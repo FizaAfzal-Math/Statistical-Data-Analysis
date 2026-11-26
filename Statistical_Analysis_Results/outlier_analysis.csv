@@ -1,0 +1,17 @@
+Variable,Lower Limit,Upper Limit,Outlier Count
+age,13.0,21.0,1
+Medu,-1.0,7.0,0
+Fedu,-2.0,6.0,0
+traveltime,-0.5,3.5,16
+studytime,-0.5,3.5,35
+failures,0.0,0.0,100
+famrel,2.5,6.5,51
+freetime,1.5,5.5,45
+goout,-1.0,7.0,0
+Dalc,-0.5,3.5,34
+Walc,-2.0,6.0,0
+health,-2.5,9.5,0
+absences,-9.0,15.0,21
+G1,5.5,17.5,16
+G2,5.5,17.5,25
+G3,4.0,20.0,16
